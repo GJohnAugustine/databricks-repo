@@ -1,0 +1,13 @@
+bundle:
+  name:cicd-test
+
+variables:
+  catalog-name:
+    description:"test pipeline"
+    default:dev
+  
+targets:
+  dev:
+    default: true
+      workspace:
+        host: https://dbc-3a02fd30-369f.cloud.databricks.com
