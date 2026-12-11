@@ -10,4 +10,15 @@ targets:
   dev:
     default: true
     workspace:
-        host: https://dbc-11c36e63-e647.cloud.databricks.com/
+      host: https://dbc-11c36e63-e647.cloud.databricks.com/  
+  test:
+    workspace:
+      host: https://dbc-11c36e63-e647.cloud.databricks.com/
+    variables:
+      catalog_name: test
+  prod:
+    workspace:
+      host: https://dbc-11c36e63-e647.cloud.databricks.com/
+    variables:
+      catalog_name: prod
+      
