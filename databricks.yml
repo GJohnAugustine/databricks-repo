@@ -5,6 +5,19 @@ variables:
   catalog_name:
     description: "test pipeline"
     default: dev
+
+resources:
+  jobs:
+    sample_job:
+     name: sample_job
+     tasks:
+      - task_key: main_task
+        notebook_task:
+         notebook_path: Practical-1.ipynb
+         base_parameters:
+          catalog: ${var.catalog_name}
+
+
   
 targets:
   dev:
