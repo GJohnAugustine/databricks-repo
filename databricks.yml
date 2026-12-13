@@ -17,21 +17,29 @@ resources:
          base_parameters:
           catalog: ${var.catalog_name}
 
-
+  pipelines:
+    sample_pipeline:
+      name: sample_pipeline_${bundle.target}
+      catalog: ${var.catalog_name}
+      schema: pipeline_output
+      serverless: true
+      libraries: 
+        - notebook:
+            path: pipeline_notebook.ipynb
   
 targets:
   dev:
     default: true
     workspace:
-      host: https://dbc-11c36e63-e647.cloud.databricks.com/  
+      host: https://dbc-102b8d81-3e3c.cloud.databricks.com/  
   test:
     workspace:
-      host: https://dbc-11c36e63-e647.cloud.databricks.com/
+      host: https://dbc-102b8d81-3e3c.cloud.databricks.com/
     variables:
       catalog_name: test
   prod:
     workspace:
-      host: https://dbc-11c36e63-e647.cloud.databricks.com/
+      host: https://dbc-102b8d81-3e3c.cloud.databricks.com/
     variables:
       catalog_name: prod
       
