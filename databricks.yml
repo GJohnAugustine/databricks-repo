@@ -31,15 +31,15 @@ targets:
   dev:
     default: true
     workspace:
-      host: https://dbc-e807a471-3bd1.cloud.databricks.com/  
+      host: https://dbc-afb3d05f-9461.cloud.databricks.com/  
   test:
     workspace:
-      host: https://dbc-e807a471-3bd1.cloud.databricks.com/
+      host: https://dbc-afb3d05f-9461.cloud.databricks.com/
     variables:
       catalog_name: test
   prod:
     workspace:
-      host: https://dbc-e807a471-3bd1.cloud.databricks.com/
+      host: https://dbc-afb3d05f-9461.cloud.databricks.com/
     variables:
       catalog_name: prod
       
